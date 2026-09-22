@@ -4,6 +4,8 @@ tags: [chinese, text]
 
 # 如何设置中文字体的斜体？
 
+中文基本没有斜体的习惯，一般用[`*strong*`](https://typst.app/docs/reference/model/strong/)加粗强调。如果您实在想用[`_emph_`](https://typst.app/docs/reference/model/emph/)，请参考下文。
+
 ## 用其它字体代替
 
 一般使用其他字体（如楷体）代替斜体：
@@ -11,9 +13,26 @@ tags: [chinese, text]
 ```typst
 -- #set page(height: auto, margin: 1em)
 -- #let 西文字体 = (name: "Libertinus Serif", covers: "latin-in-cjk")
-#show emph: text.with(font: (西文字体, "Kaiti"))
+#show emph: set text(font: (西文字体, "KaiTi"))
 孔乙己_上大人_
 ```
+
+## 用其它样式替代
+
+可以考虑放弃`_下划线_`的斜体功能，直接把它当成下划线的快捷语法用：
+
+```typst
+-- #set page(height: auto, margin: 1em)
+#set underline(offset: 0.3em, stroke: 0.05em)
+#show emph: underline
+孔乙己_上big人_
+
+// 如想一同去除西文斜体：
+#show emph: it => underline(it.body)
+孔乙己_上big人_
+```
+
+也可以改成[高亮](https://typst.app/docs/reference/text/highlight/)、[波浪线](./wave-underline.md)、[着重号](https://github.com/typst-doc-cn/clreq/issues/29)之类的样式。
 
 ## 另法：强行倾斜
 
