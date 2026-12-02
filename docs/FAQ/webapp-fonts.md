@@ -24,7 +24,7 @@ fq '[.elements.[] | { file: .elements[0].value, name: .elements[1].elements[0].v
 jq .[].name font-index.json --raw-output | sort | uniq
 ```
 
-目前字体列表如下。（2026年6月21日）
+目前字体列表如下。（最后确认于2026年12月2日）
 
 ```
 Allura
@@ -380,3 +380,7 @@ Twitter Color Emoji
 VG5000
 Vollkorn
 ```
+
+## 方法三：查看声明页面
+
+[Typst: Open-source components](https://typst.app/legal/oss-components/#fonts) 介绍 Typst 用到的开源组件，其中 Typst app → Fonts “These are the fonts…”列出了在线应用上可用的字体，以及它们的版权声明和下载地址。不过这个页面很不好翻……
