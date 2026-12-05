@@ -48,7 +48,7 @@ import WayToTypst from './.vitepress/theme/WayToTypst.vue';
 
 - [**📜 官方文档 Typst Documentation**](https://typst.app/docs/)——教程、参考手册、指南（英文）
 - [**🌌 官方宇宙 Typst Universe**](https://typst.app/universe)——浏览各种包、模板的平台（英文为主，个别页面有中文）
-- [Typst Examples Book](https://sitandr.github.io/typst-examples-book/book/)——有非常多例子（英文）
+- [Typst Examples Book](https://sitandr.github.io/typst-examples-book/book/)——有非常多例子，例如[模仿网上常见的引文块样式](https://sitandr.github.io/typst-examples-book/book/snippets/pretty.html#set-bar-to-the-texts-left)（英文）
 - [Awesome Typst](https://github.com/qjcg/awesome-typst/)（英文为主，亦有中文专版）
 
 ## 问卷调查

@@ -7,7 +7,7 @@ tags: [font, chinese, text]
 
 ## 匹配西文
 
-注意必须用`+`匹配一串西文，不然[字偶间距调整](https://wiki.wordsoftype.com/cn/entry/zi-ou-jianju)（[kerning](https://wiki.wordsoftype.com/en/entry/kerning)）会失效。
+注意必须用`+`匹配一串西文，不然[字偶间距调整](https://wiki.wordsoftype.com/zh/entry/zi-ou-jianju)（[kerning](https://wiki.wordsoftype.com/en/entry/kerning)）会失效。
 
 ```typst {1}
 -- #set page(width: auto, height: auto, margin: 1em)
