@@ -20,7 +20,7 @@ importers:
     devDependencies:
       '@nolebase/vitepress-plugin-git-changelog':
         specifier: ^2.18.2
-        version: 2.18.2(patch_hash=616dace0668592bf5dc98c80c63ffa931449a071d3cc02bc116f844b9d4920cb)(vitepress@2.0.0-alpha.17(@types/node@26.6.2)(jiti@2.7.0)(less@4.8.1)(lightningcss@1.33.0)(postcss@8.5.28))(vue@3.5.48)
+        version: 2.18.2(patch_hash=616dace0668592bf5dc98c80c63ffa931449a071d3cc02bc116f844b9d4920cb)(vitepress@2.0.0-alpha.17(@types/node@26.6.12)(jiti@2.7.0)(less@4.8.1)(lightningcss@1.33.0)(postcss@8.5.28))(vue@3.5.48)
       '@shikijs/transformers':
         specifier: ^4.4.3
         version: 4.4.3
@@ -31,8 +31,8 @@ importers:
         specifier: ^3.0.4
         version: 3.0.4
       '@types/node':
-        specifier: ^26.6.2
-        version: 26.6.2
+        specifier: ^26.6.12
+        version: 26.6.12
       '@types/which':
         specifier: ^3.0.4
         version: 3.0.4
@@ -50,13 +50,13 @@ importers:
         version: 0.8.1(prettier@3.9.8)
       unocss:
         specifier: ^66.14.0
-        version: 66.14.0(@oxc-project/types@0.153.0)(cac@7.1.1)(rolldown@1.2.9)(rollup@4.62.4)(srvx@1.0.11)(vite@8.3.0(@types/node@26.6.2)(esbuild@0.28.2)(jiti@2.7.0)(less@4.8.1))
+        version: 66.14.0(@oxc-project/types@0.153.0)(cac@7.1.1)(rolldown@1.2.9)(rollup@4.62.4)(srvx@1.0.11)(vite@8.3.0(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.8.1))
       vite:
         specifier: ^8.3.0
-        version: 8.3.0(@types/node@26.6.2)(esbuild@0.28.2)(jiti@2.7.0)(less@4.8.1)
+        version: 8.3.0(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.8.1)
       vitepress:
         specifier: 2.0.0-alpha.17
-        version: 2.0.0-alpha.17(@types/node@26.6.2)(jiti@2.7.0)(less@4.8.1)(lightningcss@1.33.0)(postcss@8.5.28)
+        version: 2.0.0-alpha.17(@types/node@26.6.12)(jiti@2.7.0)(less@4.8.1)(lightningcss@1.33.0)(postcss@8.5.28)
       vue:
         specifier: ^3.5.48
         version: 3.5.48
@@ -752,8 +752,8 @@ packages:
   '@types/mdurl@2.0.0':
     resolution: {integrity: sha512-RGdgjQUZba5p6QEFAVx2OGb8rQDL/cPRG7GiedRzMcJ1tYnUANBncjbSB1NRGwbvjcPeikRABz2nshyPk1bhWg==}
 
-  '@types/node@26.6.2':
-    resolution: {integrity: sha512-X1P21scMv4zGKLYqjdGjaKa7COa0RKVYYZZN/NfvLQ1JegxFhdhpZG/Lyn8AXx6CDUavKAd11v6BvfpkDByK8g==}
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
   '@types/unist@3.0.3':
     resolution: {integrity: sha512-ko/gIFJRv177XgZsZcBwnqJN5x/Gien8qNOn0D5bQU/zAzVf9Zt3BlcUiLqhV9y4ARk0GbT3tnUiPNgnTXzc/Q==}
@@ -2072,19 +2072,19 @@ snapshots:
       '@nodelib/fs.scandir': 2.1.5
       fastq: 1.20.1
 
-  '@nolebase/ui@2.18.2(vitepress@2.0.0-alpha.17(@types/node@26.6.2)(jiti@2.7.0)(less@4.8.1)(lightningcss@1.33.0)(postcss@8.5.28))(vue@3.5.48)':
+  '@nolebase/ui@2.18.2(vitepress@2.0.0-alpha.17(@types/node@26.6.12)(jiti@2.7.0)(less@4.8.1)(lightningcss@1.33.0)(postcss@8.5.28))(vue@3.5.48)':
     dependencies:
       '@iconify-json/octicon': 1.2.32
       less: 4.8.1
-      vitepress: 2.0.0-alpha.17(@types/node@26.6.2)(jiti@2.7.0)(less@4.8.1)(lightningcss@1.33.0)(postcss@8.5.28)
+      vitepress: 2.0.0-alpha.17(@types/node@26.6.12)(jiti@2.7.0)(less@4.8.1)(lightningcss@1.33.0)(postcss@8.5.28)
       vue: 3.5.48
     transitivePeerDependencies:
       - supports-color
 
-  '@nolebase/vitepress-plugin-git-changelog@2.18.2(patch_hash=616dace0668592bf5dc98c80c63ffa931449a071d3cc02bc116f844b9d4920cb)(vitepress@2.0.0-alpha.17(@types/node@26.6.2)(jiti@2.7.0)(less@4.8.1)(lightningcss@1.33.0)(postcss@8.5.28))(vue@3.5.48)':
+  '@nolebase/vitepress-plugin-git-changelog@2.18.2(patch_hash=616dace0668592bf5dc98c80c63ffa931449a071d3cc02bc116f844b9d4920cb)(vitepress@2.0.0-alpha.17(@types/node@26.6.12)(jiti@2.7.0)(less@4.8.1)(lightningcss@1.33.0)(postcss@8.5.28))(vue@3.5.48)':
     dependencies:
       '@iconify-json/octicon': 1.2.32
-      '@nolebase/ui': 2.18.2(vitepress@2.0.0-alpha.17(@types/node@26.6.2)(jiti@2.7.0)(less@4.8.1)(lightningcss@1.33.0)(postcss@8.5.28))(vue@3.5.48)
+      '@nolebase/ui': 2.18.2(vitepress@2.0.0-alpha.17(@types/node@26.6.12)(jiti@2.7.0)(less@4.8.1)(lightningcss@1.33.0)(postcss@8.5.28))(vue@3.5.48)
       colorette: 2.0.20
       date-fns: 4.4.0
       defu: 6.1.7
@@ -2094,7 +2094,7 @@ snapshots:
       gray-matter: 4.0.3
       less: 4.8.1
       uncrypto: 0.1.3
-      vitepress: 2.0.0-alpha.17(@types/node@26.6.2)(jiti@2.7.0)(less@4.8.1)(lightningcss@1.33.0)(postcss@8.5.28)
+      vitepress: 2.0.0-alpha.17(@types/node@26.6.12)(jiti@2.7.0)(less@4.8.1)(lightningcss@1.33.0)(postcss@8.5.28)
     transitivePeerDependencies:
       - supports-color
       - vue
@@ -2377,7 +2377,7 @@ snapshots:
 
   '@types/mdurl@2.0.0': {}
 
-  '@types/node@26.6.2':
+  '@types/node@26.6.12':
     dependencies:
       undici-types: 8.9.0
 
@@ -2428,7 +2428,7 @@ snapshots:
     dependencies:
       '@unocss/core': 66.14.0
 
-  '@unocss/inspector@66.14.0(cac@7.1.1)(srvx@1.0.11)(vite@8.3.0(@types/node@26.6.2)(esbuild@0.28.2)(jiti@2.7.0)(less@4.8.1))':
+  '@unocss/inspector@66.14.0(cac@7.1.1)(srvx@1.0.11)(vite@8.3.0(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.8.1))':
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@unocss/autocomplete': 66.14.0
@@ -2441,7 +2441,7 @@ snapshots:
       tinyglobby: 0.2.17
       unplugin-utils: 0.3.2
     optionalDependencies:
-      vite: 8.3.0(@types/node@26.6.2)(esbuild@0.28.2)(jiti@2.7.0)(less@4.8.1)
+      vite: 8.3.0(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.8.1)
     transitivePeerDependencies:
       - '@devframes/agentic'
       - cac
@@ -2545,28 +2545,28 @@ snapshots:
     dependencies:
       '@unocss/core': 66.14.0
 
-  '@unocss/vite@66.14.0(cac@7.1.1)(srvx@1.0.11)(vite@8.3.0(@types/node@26.6.2)(esbuild@0.28.2)(jiti@2.7.0)(less@4.8.1))':
+  '@unocss/vite@66.14.0(cac@7.1.1)(srvx@1.0.11)(vite@8.3.0(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.8.1))':
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@unocss/config': 66.14.0
       '@unocss/core': 66.14.0
-      '@unocss/inspector': 66.14.0(cac@7.1.1)(srvx@1.0.11)(vite@8.3.0(@types/node@26.6.2)(esbuild@0.28.2)(jiti@2.7.0)(less@4.8.1))
+      '@unocss/inspector': 66.14.0(cac@7.1.1)(srvx@1.0.11)(vite@8.3.0(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.8.1))
       chokidar: 5.0.0
       magic-string: 1.5.2
       pathe: 2.0.3
       tinyglobby: 0.2.17
       unplugin-utils: 0.3.2
-      vite: 8.3.0(@types/node@26.6.2)(esbuild@0.28.2)(jiti@2.7.0)(less@4.8.1)
+      vite: 8.3.0(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.8.1)
     transitivePeerDependencies:
       - '@devframes/agentic'
       - cac
       - ocache
       - srvx
 
-  '@vitejs/plugin-vue@6.0.8(vite@7.3.6(@types/node@26.6.2)(jiti@2.7.0)(less@4.8.1)(lightningcss@1.33.0))(vue@3.5.48)':
+  '@vitejs/plugin-vue@6.0.8(vite@7.3.6(@types/node@26.6.12)(jiti@2.7.0)(less@4.8.1)(lightningcss@1.33.0))(vue@3.5.48)':
     dependencies:
       '@rolldown/pluginutils': 1.0.1
-      vite: 7.3.6(@types/node@26.6.2)(jiti@2.7.0)(less@4.8.1)(lightningcss@1.33.0)
+      vite: 7.3.6(@types/node@26.6.12)(jiti@2.7.0)(less@4.8.1)(lightningcss@1.33.0)
       vue: 3.5.48
 
   '@vue/compiler-core@3.5.48':
@@ -3445,7 +3445,7 @@ snapshots:
       unist-util-is: 6.0.1
       unist-util-visit-parents: 6.0.2
 
-  unocss@66.14.0(@oxc-project/types@0.153.0)(cac@7.1.1)(rolldown@1.2.9)(rollup@4.62.4)(srvx@1.0.11)(vite@8.3.0(@types/node@26.6.2)(esbuild@0.28.2)(jiti@2.7.0)(less@4.8.1)):
+  unocss@66.14.0(@oxc-project/types@0.153.0)(cac@7.1.1)(rolldown@1.2.9)(rollup@4.62.4)(srvx@1.0.11)(vite@8.3.0(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.8.1)):
     dependencies:
       '@unocss/cli': 66.14.0
       '@unocss/core': 66.14.0
@@ -3464,7 +3464,7 @@ snapshots:
       '@unocss/transformer-compile-class': 66.14.0
       '@unocss/transformer-directives': 66.14.0
       '@unocss/transformer-variant-group': 66.14.0
-      '@unocss/vite': 66.14.0(cac@7.1.1)(srvx@1.0.11)(vite@8.3.0(@types/node@26.6.2)(esbuild@0.28.2)(jiti@2.7.0)(less@4.8.1))
+      '@unocss/vite': 66.14.0(cac@7.1.1)(srvx@1.0.11)(vite@8.3.0(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.8.1))
     transitivePeerDependencies:
       - '@devframes/agentic'
       - '@oxc-project/types'
@@ -3490,7 +3490,7 @@ snapshots:
       '@types/unist': 3.0.3
       vfile-message: 4.0.3
 
-  vite@7.3.6(@types/node@26.6.2)(jiti@2.7.0)(less@4.8.1)(lightningcss@1.33.0):
+  vite@7.3.6(@types/node@26.6.12)(jiti@2.7.0)(less@4.8.1)(lightningcss@1.33.0):
     dependencies:
       esbuild: 0.28.2
       fdir: 6.5.0(picomatch@4.0.7)
@@ -3499,13 +3499,13 @@ snapshots:
       rollup: 4.62.4
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@types/node': 26.6.2
+      '@types/node': 26.6.12
       fsevents: 2.3.3
       jiti: 2.7.0
       less: 4.8.1
       lightningcss: 1.33.0
 
-  vite@8.3.0(@types/node@26.6.2)(esbuild@0.28.2)(jiti@2.7.0)(less@4.8.1):
+  vite@8.3.0(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(less@4.8.1):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -3513,13 +3513,13 @@ snapshots:
       rolldown: 1.2.9
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@types/node': 26.6.2
+      '@types/node': 26.6.12
       esbuild: 0.28.2
       fsevents: 2.3.3
       jiti: 2.7.0
       less: 4.8.1
 
-  vitepress@2.0.0-alpha.17(@types/node@26.6.2)(jiti@2.7.0)(less@4.8.1)(lightningcss@1.33.0)(postcss@8.5.28):
+  vitepress@2.0.0-alpha.17(@types/node@26.6.12)(jiti@2.7.0)(less@4.8.1)(lightningcss@1.33.0)(postcss@8.5.28):
     dependencies:
       '@docsearch/css': 4.7.0
       '@docsearch/js': 4.7.0
@@ -3529,7 +3529,7 @@ snapshots:
       '@shikijs/transformers': 3.23.0
       '@shikijs/types': 3.23.0
       '@types/markdown-it': 14.1.2
-      '@vitejs/plugin-vue': 6.0.8(vite@7.3.6(@types/node@26.6.2)(jiti@2.7.0)(less@4.8.1)(lightningcss@1.33.0))(vue@3.5.48)
+      '@vitejs/plugin-vue': 6.0.8(vite@7.3.6(@types/node@26.6.12)(jiti@2.7.0)(less@4.8.1)(lightningcss@1.33.0))(vue@3.5.48)
       '@vue/devtools-api': 8.2.1
       '@vue/shared': 3.5.41
       '@vueuse/core': 14.4.0(vue@3.5.48)
@@ -3538,7 +3538,7 @@ snapshots:
       mark.js: 8.11.1
       minisearch: 7.2.0
       shiki: 3.23.0
-      vite: 7.3.6(@types/node@26.6.2)(jiti@2.7.0)(less@4.8.1)(lightningcss@1.33.0)
+      vite: 7.3.6(@types/node@26.6.12)(jiti@2.7.0)(less@4.8.1)(lightningcss@1.33.0)
       vue: 3.5.48
     optionalDependencies:
       postcss: 8.5.28
