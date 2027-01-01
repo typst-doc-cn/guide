@@ -10,7 +10,7 @@
   },
   "devDependencies": {
     "@nolebase/vitepress-plugin-git-changelog": "^2.18.2",
-    "@shikijs/transformers": "^4.4.3",
+    "@shikijs/transformers": "^4.8.1",
     "@std/fmt": "jsr:^1.0.10",
     "@types/markdown-it-footnote": "^3.0.4",
     "@types/node": "^26.6.12",
